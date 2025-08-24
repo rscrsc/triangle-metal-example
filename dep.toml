@@ -1,0 +1,12 @@
+[[deps]]
+name = "rgfw"
+version = "master"
+
+[deps.source]
+type = "git"
+url  = "https://github.com/ColleagueRiley/RGFW.git"
+ref  = "master"
+
+[deps.build]
+system = "header-only"
+include = "."
